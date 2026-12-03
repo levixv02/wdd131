@@ -791,3 +791,30 @@ footer{
 
 }
 
+
+label{
+    display:block;
+    font-weight:bold;
+    margin-bottom:0.5rem;
+    color:var(--primary);
+}
+
+.card,
+.price-card,
+.review-card{
+    transition:
+    transform .3s ease,
+    box-shadow .3s ease;
+}
+
+.card:hover,
+.price-card:hover,
+.review-card:hover{
+    box-shadow:0 15px 30px rgba(0,0,0,.15);
+}
+
+#visit-counter{
+    margin-top:.5rem;
+    color:var(--accent);
+    font-weight:bold;
+}
